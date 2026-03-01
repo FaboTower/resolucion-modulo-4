@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Módulo 4 - Constructores (Cronómetro y Sumatoria)</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Constructores y Clases en JavaScript</h1>
+      <p>Clases: <strong>Cronometro</strong> y <strong>Sumatoria</strong>.</p>
+    </header>
+
+    <!-- CRONÓMETRO -->
+    <section class="card">
+      <h2>Cronómetro</h2>
+
+      <label>Tiempo transcurrido:</label>
+      <div id="clock" class="display">00:00</div>
+
+      <div class="buttons">
+        <button id="btnMostrarTiempo">Mostrar tiempo</button>
+        <button id="btnReiniciarTiempo">Reiniciar</button>
+      </div>
+    </section>
+
+    <!-- SUMATORIA -->
+    <section class="card">
+      <h2>Sumatoria</h2>
+
+      <div class="row">
+        <div class="field">
+          <label>Base aleatoria:</label>
+          <input id="baseInput" type="number" readonly />
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="btnSumar">Sumar</button>
+      </div>
+
+      <div class="salida-box">
+        <h3>Salida:</h3>
+        <ul id="historial" class="history"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

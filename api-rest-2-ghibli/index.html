@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API REST #2 - Clase GhibliAPI</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Consumo de API REST con clase <code>GhibliAPI</code></h1>
+      <p>
+        Botones para: Títulos y Directores, Títulos y Año, Filtrar por Año (prompt),
+        Títulos y Descripción, Listar IDs.
+      </p>
+      <p class="hint">
+        Abre la consola (F12 → Console). Usaremos <code>console.table()</code> para mostrar tablas.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Acciones</h2>
+
+      <div class="buttons">
+        <button id="btnTitulosDirectores">Títulos y Directores</button>
+        <button id="btnTitulosAnio">Títulos y Año</button>
+        <button id="btnFiltrarAnio">Filtrar por Año (prompt)</button>
+        <button id="btnTitulosDescripcion">Títulos y Descripción</button>
+        <button id="btnListarIds">Listar IDs</button>
+        <button id="btnLimpiar" class="secondary">Limpiar salida</button>
+      </div>
+
+      <div class="status">
+        <span id="status">Estado: esperando acción…</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Salida</h2>
+      <pre id="salida" class="output">Presiona un botón para comenzar…</pre>
+    </section>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

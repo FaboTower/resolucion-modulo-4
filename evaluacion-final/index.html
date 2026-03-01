@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaluación Final M4 - Usuarios (XHR + Clases)</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Evaluación Final Módulo 4</h1>
+      <p>
+        Clase que administra usuarios desde JSONPlaceholder usando <strong>XMLHttpRequest</strong> en el constructor.
+      </p>
+      <p class="hint">
+        Tip: abre la consola (F12 → Console). La evaluación pide mostrar por consola.  [oai_citation:1‡Evaluación Final Módulo 4.pdf](sediment://file_00000000847c71f5b74906b66ebb30a1)
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Acciones</h2>
+
+      <div class="buttons">
+        <button id="btnListarNombres">Listar nombres</button>
+        <button id="btnBuscarBasico">Buscar básico (username + email)</button>
+        <button id="btnBuscarDireccion">Buscar dirección (completa)</button>
+        <button id="btnBuscarAvanzado">Buscar avanzado (tel/web/company)</button>
+        <button id="btnListarCompanias">Listar compañías + catchphrase</button>
+        <button id="btnListarOrdenados">Listar nombres (A–Z)</button>
+        <button id="btnLimpiar" class="secondary">Limpiar salida</button>
+      </div>
+
+      <div class="status">
+        <span id="status">Estado: iniciando…</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Salida en pantalla</h2>
+      <pre id="out" class="output">Cargando usuarios…</pre>
+      <p class="hint">
+        Aunque la salida principal se muestra por consola (como pide el PDF), aquí dejamos un “resumen” visible.
+      </p>
+    </section>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

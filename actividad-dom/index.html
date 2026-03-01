@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actividad DOM (REPETIR / APLICAR / CALCULAR / INVERTIR)</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Actividad DOM</h1>
+      <p>
+        4 mini-ejercicios: <strong>Repetir</strong>, <strong>Aplicar color</strong>,
+        <strong>Calcular</strong> e <strong>Invertir</strong>.
+      </p>
+      <p class="hint">
+        Tip: abre la consola (F12) para ver logs y depurar.
+      </p>
+    </header>
+
+    <!-- 1) REPETIR -->
+    <section class="card">
+      <h2>1) REPETIR!</h2>
+
+      <div class="grid">
+        <label>
+          Palabra:
+          <input id="txtPalabra" type="text" placeholder="Ej: Hola" />
+        </label>
+
+        <label>
+          ¿Cuántas veces?
+          <input id="numVeces" type="number" min="1" max="100" value="3" />
+        </label>
+
+        <button id="btnRepetir">REPETIR!</button>
+      </div>
+
+      <div class="output" id="outRepetir">Salida aquí...</div>
+    </section>
+
+    <!-- 2) APLICAR -->
+    <section class="card">
+      <h2>2) APLICAR!</h2>
+
+      <div class="grid">
+        <label>
+          Elija un color:
+          <input id="colorPicker" type="color" value="#00ff00" />
+        </label>
+
+        <button id="btnAplicar">APLICAR!</button>
+      </div>
+
+      <p id="lorem" class="lorem">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Similique possimus
+        incidunt ducimus officiis tempore blanditiis sapiente perferendis non.
+        Eligendi corrupti eveniet quae saepe eaque itaque labore fugiat tempora,
+        consequatur quam?
+      </p>
+    </section>
+
+    <!-- 3) CALCULAR -->
+    <section class="card">
+      <h2>3) CALCULAR!</h2>
+
+      <div class="grid">
+        <label>
+          Ingrese un número:
+          <input id="numA" type="number" step="any" placeholder="Ej: 5" />
+        </label>
+
+        <label>
+          Ingrese otro número:
+          <input id="numB" type="number" step="any" placeholder="Ej: 10" />
+        </label>
+
+        <button id="btnCalcular">CALCULAR!</button>
+      </div>
+
+      <pre class="output pre" id="outCalcular">Salida aquí...</pre>
+    </section>
+
+    <!-- 4) INVERTIR -->
+    <section class="card">
+      <h2>4) INVERTIR!</h2>
+
+      <div class="grid">
+        <label>
+          Ingrese algo:
+          <input id="txtInvertir" type="text" placeholder="Ej: Holanda que talca" />
+        </label>
+
+        <button id="btnInvertir">INVERTIR!</button>
+      </div>
+
+      <div class="output" id="outInvertir">Salida aquí...</div>
+    </section>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

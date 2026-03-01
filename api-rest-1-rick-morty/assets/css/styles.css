@@ -1,0 +1,133 @@
+* { box-sizing: border-box; }
+
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:#0f172a;
+  color:#e2e8f0;
+}
+
+.container{
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header { margin-bottom: 14px; }
+.hint { opacity: .8; }
+
+.card{
+  background:#111827;
+  border:1px solid #1f2937;
+  border-radius:14px;
+  padding:16px;
+  margin:12px 0;
+}
+
+.buttons{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:10px;
+}
+
+button{
+  border:1px solid #334155;
+  background:#1d4ed8;
+  color:white;
+  padding:10px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:800;
+}
+
+button.secondary{ background: transparent; }
+button:hover{ filter:brightness(1.05); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+
+.row{
+  display:flex;
+  gap:12px;
+  align-items:end;
+  flex-wrap:wrap;
+  margin-top: 12px;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+select{
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid #334155;
+  background:#0b1220;
+  color:#e2e8f0;
+  min-width: 280px;
+}
+
+.status{
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border:1px solid #1f2937;
+  background:#0b1220;
+}
+
+.output{
+  margin-top: 10px;
+  background:#0b1220;
+  border:1px solid #1f2937;
+  border-radius:12px;
+  padding:12px;
+  min-height: 200px;
+}
+
+.muted{ opacity:.8; }
+
+.list{
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+
+.group{
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  background:#111827;
+}
+
+.group h3{
+  margin: 0 0 8px;
+}
+
+.card-persona{
+  display:flex;
+  gap: 12px;
+  align-items: center;
+  border:1px solid #1f2937;
+  background:#111827;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.card-persona img{
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: cover;
+  border:1px solid #1f2937;
+}
+
+.kv{
+  display:grid;
+  gap: 6px;
+}
+.kv div span{
+  opacity:.8;
+}
